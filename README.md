@@ -37,3 +37,13 @@ A community blogging platform built with **Next.js, Supabase, and Tailwind CSS**
 ## Education
 
 **IIITDM Jabalpur** · B.Tech in Smart Manufacturing · 2024–present
+
+## GitHub Analytics
+
+![Profile views](https://komarev.com/ghpvc/?username=piyushkumariiitj&label=Profile%20Views&color=2c5364&style=flat-square)
+[![GitHub followers](https://img.shields.io/github/followers/piyushkumariiitj?label=Followers&style=flat-square&color=2c5364)](https://github.com/piyushkumariiitj?tab=followers)
+
+![GitHub profile activity summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=piyushkumariiitj&theme=tokyonight)
+
+![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyushkumariiitj&theme=tokyonight)
+![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=piyushkumariiitj&theme=tokyonight)
