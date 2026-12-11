@@ -78,3 +78,10 @@ A community blogging platform built with **Next.js, Supabase, and Tailwind CSS**
 ![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyushkumariiitj&theme=tokyonight)
 
 ![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=piyushkumariiitj&theme=tokyonight)
+
+### Pac-Man Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man animation eating my GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph.svg">
+</picture>
