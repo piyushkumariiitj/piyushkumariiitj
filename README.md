@@ -15,7 +15,7 @@ I build web applications and work on authentication, backend APIs, and applied m
 
 ### IIITDM Jabalpur · Web Development Internship
 
-- Worked on the institute’s Sports Meet website as part of my internship.
+- Worked on the [Inter IIIT Employees Sports Meet 2026 website](https://employee-sportsmeet.iiitdmj.ac.in/) as part of my internship.
 
 ## Featured Projects
 
