@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph-dark.svg?style=arcade">
-  <img alt="Pac-Man animation eating my GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph.svg?style=arcade">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man animation eating my GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/pacman-contribution-graph.svg">
 </picture>
 
 # Piyush Kumar
