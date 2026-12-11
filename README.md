@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man animation eating my GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph.svg">
+</picture>
+
 # Piyush Kumar
 
 **Full-stack developer · B.Tech in Smart Manufacturing at IIITDM Jabalpur**
@@ -8,24 +13,20 @@ I build web applications and work on authentication, backend APIs, and applied m
 
 ## Internship Experience
 
-### Tata Steel · Software Development Intern
+### <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Tata_Steel_Logo.svg" alt="" width="76" /> &nbsp;Tata Steel · Software Development Intern
 
 - Worked on a login system with user ID, password, and CAPTCHA verification.
 - Worked on frontend and backend input validation, error handling, and automated email notifications for authentication events.
 
-### IIITDM Jabalpur · Web Development Internship
+### <img src="https://fusion.iiitdmj.ac.in/assets/iiitdmj_logo-v9-ebxtE.png" alt="" width="25" /> &nbsp;IIITDM Jabalpur · Web Development Internship
 
 - Worked on the [Inter IIIT Employees Sports Meet 2026 website](https://employee-sportsmeet.iiitdmj.ac.in/) as part of my internship. The site brings together schedules, fixtures, results, and medal standings for a Sports Meet that brought 11 institutes to IIITDM Jabalpur to compete across 13 sports.
-
-[![Sports Meet results page showing filters and match results](https://github.com/user-attachments/assets/524c317c-2b82-4c23-8285-b09cdcf059b4)](https://employee-sportsmeet.iiitdmj.ac.in/results)
 
 ## Featured Projects
 
 ### [Lumina CLI](https://github.com/piyushkumariiitj/lumina-cli)
 
 A terminal-based AI coding assistant.
-
-[![Lumina CLI interactive menu from the project documentation](https://github.com/user-attachments/assets/be0300a6-051f-45f0-b921-f3ff61471eaa)](https://github.com/piyushkumariiitj/lumina-cli)
 
 ### [OpenBlog](https://github.com/piyushkumariiitj/OpenBlog)
 
@@ -78,10 +79,3 @@ A community blogging platform built with **Next.js, Supabase, and Tailwind CSS**
 ![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyushkumariiitj&theme=tokyonight)
 
 ![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=piyushkumariiitj&theme=tokyonight)
-
-### Pac-Man Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man animation eating my GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/output/pacman-contribution-graph.svg">
-</picture>
