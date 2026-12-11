@@ -18,7 +18,7 @@ I build web applications and work on authentication, backend APIs, and applied m
 - Worked on a login system with user ID, password, and CAPTCHA verification.
 - Worked on frontend and backend input validation, error handling, and automated email notifications for authentication events.
 
-### <img src="https://fusion.iiitdmj.ac.in/assets/iiitdmj_logo-v9-ebxtE.png" alt="" width="25" /> &nbsp;IIITDM Jabalpur · Web Development Internship
+### <img src="https://www.iiitdmj.ac.in/img/logo_mobile.png" alt="IIITDM Jabalpur logo" width="30" height="30" /> &nbsp;IIITDM Jabalpur · Web Development Internship
 
 - Worked on the [Inter IIIT Employees Sports Meet 2026 website](https://employee-sportsmeet.iiitdmj.ac.in/) as part of my internship. The site brings together schedules, fixtures, results, and medal standings for a Sports Meet that brought 11 institutes to IIITDM Jabalpur to compete across 13 sports.
 
@@ -26,11 +26,11 @@ I build web applications and work on authentication, backend APIs, and applied m
 
 ### [Lumina CLI](https://github.com/piyushkumariiitj/lumina-cli)
 
-A terminal-based AI coding assistant.
+A terminal-based AI coding assistant that can explain code, help debug a project, and work through changes in an existing repository. Its `lumina task` mode proposes a plan for your approval, then edits files and reports the results of checks such as tests, linting, or a build.
 
 ### [OpenBlog](https://github.com/piyushkumariiitj/OpenBlog)
 
-A community blogging platform built with **Next.js, Supabase, and Tailwind CSS**. It includes Google sign-in, a block editor, and a public feed for published stories.
+A community publishing platform built with **Next.js, Supabase, and Tailwind CSS**. Writers can sign in with Google and use a block editor to compose stories with images and code snippets. Readers can browse recent posts on the homepage or explore the full archive.
 
 ## Technical Skills
 
@@ -79,3 +79,4 @@ A community blogging platform built with **Next.js, Supabase, and Tailwind CSS**
 ![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyushkumariiitj&theme=tokyonight)
 
 ![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=piyushkumariiitj&theme=tokyonight)
+
