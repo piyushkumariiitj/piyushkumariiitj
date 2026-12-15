@@ -1,6 +1,4 @@
-name: 🎮 Pac-Man Contribution Graph
-run-name: 🎮 Update contribution animation · ${{ github.event_name }}
-
+name: 🐍 Contribution Snake
 on:
   schedule:
     - cron: '23 3 * * *'
@@ -10,84 +8,40 @@ on:
     paths: ['.github/workflows/pacman.yml']
 
 concurrency:
-  group: pacman-contribution-graph
+  group: profile-contribution-graph
   cancel-in-progress: false
 
 jobs:
   publish:
-    name: Generate and publish the animation
+    name: Generate and publish the contribution snake
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write
-
     steps:
-      - name: Generate the light and dark animations
-        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1 # main
+      - name: Animate the contribution calendar
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: pacman
-
-      - name: Apply the README palette and arcade frame
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+      - name: Check both animations
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-
-          themes = {
-              '': (['#ffffff', '#ebedf0', '#9be9a8', '#40c463', '#30a14e', '#216e39', '#57606a'],
-                   ['#f1f7fb', '#dce8ef', '#9edce4', '#4eb8c8', '#238b9f', '#18536d', '#304f69'],
-                   '#dcecf5', '#287f99', '#254861'),
-              '-dark': (['#0d1117', '#161b22', '#0e4429', '#006d32', '#26a641', '#39d353', '#8b949e'],
-                        ['#111727', '#202c43', '#244963', '#21758a', '#24a5b4', '#63e4df', '#a4bed7'],
-                        '#1e3650', '#4bd1d1', '#c2d9ed'),
-          }
-          for suffix, (original, palette, backdrop, accent, title) in themes.items():
-              path = Path(f'dist/pacman-contribution-graph{suffix}.svg')
-              svg = path.read_text(encoding='utf-8')
-              colors = dict(zip(original, palette))
-              svg = re.sub(r'(fill=")(#[0-9a-fA-F]{6})(")',
-                           lambda m: m[1] + colors.get(m[2].lower(), m[2]) + m[3], svg)
-              start = svg.index('<svg')
-              end = svg.index('>', start) + 1
-              graph = svg[end:svg.rindex('</svg>')]
-              frame = f'''<svg width="1202" height="239" viewBox="0 0 1202 239" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Pac-Man GitHub contribution graph">
-                <defs><linearGradient id="readme-frame" x2="1" y2="1"><stop stop-color="{backdrop}"/><stop offset="1" stop-color="{palette[0]}"/></linearGradient></defs>
-                <rect x="1" y="1" width="1200" height="237" rx="16" fill="url(#readme-frame)" stroke="{accent}" stroke-opacity=".65"/>
-                <circle cx="25" cy="23" r="4" fill="{accent}"/>
-                <text x="38" y="28" fill="{title}" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.2">CONTRIBUTION ARCADE</text>
-                <path d="M998 23h178" stroke="{accent}" stroke-opacity=".4"/>
-                <g transform="translate(18 39)">{graph}</g>
-              </svg>'''
-              path.write_text(frame, encoding='utf-8')
-          PY
-
-      - name: Validate both SVG files
-        run: |
-          for graph in dist/pacman-contribution-graph{,-dark}.svg; do
-            if ! test -s "$graph" || ! grep -q '<svg' "$graph"; then
-              echo "::error file=$graph::Expected a non-empty SVG for the profile README."
-              exit 1
-            fi
+          for file in dist/github-snake{,-dark}.svg; do
+            grep -q '@keyframes' "$file"
           done
-
-      - name: Publish both themes to the output branch
+      - name: Publish light and dark SVGs
         uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
+          keep_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Write the run summary
+      - name: Link the published graphs
         run: |
-          {
-            echo '### 🎮 Pac-Man animation published'
-            echo
-            echo '| Theme | File |'
-            echo '| --- | --- |'
-            echo "| ☀️ Light | [Open SVG]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/output/pacman-contribution-graph.svg) |"
-            echo "| 🌙 Dark | [Open SVG]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/output/pacman-contribution-graph-dark.svg) |"
-            echo
-            echo "[View the GitHub profile]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY_OWNER)"
-          } >> "$GITHUB_STEP_SUMMARY"
+          base="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/output"
+          echo "### 🐍 Contribution snake" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Light]($base/github-snake.svg) · [Dark]($base/github-snake-dark.svg) · [Profile]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY_OWNER)" >> "$GITHUB_STEP_SUMMARY"
