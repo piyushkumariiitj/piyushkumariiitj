@@ -3,13 +3,23 @@
   <img alt="Snake eating my green GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake.svg">
 </picture>
 
-# Piyush Kumar
+<h1 align="center">Hi, I’m Piyush Kumar 👋</h1>
 
-**Full-stack developer · B.Tech in Smart Manufacturing at IIITDM Jabalpur**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2300&amp;pause=1800&amp;color=239EAB&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=40&amp;lines=Full-stack+developer;From+live+scoreboards+to+the+CLI;Exploring+applied+machine+learning" alt="Full-stack developer exploring applied machine learning" />
+</p>
 
-I build web applications and work on authentication, backend APIs, and applied machine learning.
+<p align="center"><strong>B.Tech in Smart Manufacturing · IIITDM Jabalpur</strong></p>
 
-[LinkedIn](https://www.linkedin.com/in/piyushkumariiitj/) · [Email](mailto:piyush990841@gmail.com) · [GitHub repositories](https://github.com/piyushkumariiitj?tab=repositories)
+<p align="center">
+  I build web apps and developer tools, from a sports platform for 11 IIITs to Lumina CLI, an AI coding assistant for the terminal. I’m especially interested in authentication, backend APIs, and applied machine learning.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/piyushkumariiitj/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="mailto:piyush990841@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-116A73?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://github.com/piyushkumariiitj?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+</p>
 
 ## 💼 Experience
 
