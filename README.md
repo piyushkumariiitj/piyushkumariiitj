@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake-dark.svg?grid=bounded">
-  <img alt="Snake eating my green GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake.svg?grid=bounded">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/calendar-snake-dark.svg">
+  <img alt="Snake eating my green GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/calendar-snake.svg">
 </picture>
 
 <h1 align="center">Hi, I’m Piyush Kumar 👋</h1>
