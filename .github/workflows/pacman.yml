@@ -28,6 +28,7 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
       - name: Keep every snake segment inside the calendar
         run: |
+          mkdir -p bounded
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -62,18 +63,18 @@ jobs:
               assert all(0 <= int(x) <= right and 0 <= int(y) <= bottom
                          for x, y in move.findall(svg))
               print(f'{path}: checked {count} positions on {len(xs)} x {len(ys)} grid')
-              path.write_text(svg)
+              (Path('bounded') / path.name).write_text(svg)
           PY
       - name: Check both animations
         run: |
-          for file in dist/github-snake{,-dark}.svg; do
+          for file in bounded/github-snake{,-dark}.svg; do
             grep -q '@keyframes' "$file"
           done
       - name: Publish light and dark SVGs
         uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: bounded
           keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
