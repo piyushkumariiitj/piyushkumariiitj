@@ -26,6 +26,44 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+      - name: Keep every snake segment inside the calendar
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          move = re.compile(r'translate\((-?\d+)px,(-?\d+)px\)')
+          for path in (Path('dist/github-snake.svg'), Path('dist/github-snake-dark.svg')):
+              svg = path.read_text()
+              cells = {(int(r.get('x')), int(r.get('y'))) for r in ET.fromstring(svg)
+                       if r.get('class', '').split()[:1] == ['c']}
+              xs = sorted({x for x, y in cells})
+              ys = sorted({y for x, y in cells})
+              step = xs[1] - xs[0]
+              assert len(ys) == 7 and step == ys[1] - ys[0]
+              right = xs[-1] - xs[0]
+              bottom = ys[-1] - ys[0]
+
+              # Project off-board turns onto the edge, preserving animation timing.
+              def constrain(match):
+                  x, y = map(int, match.groups())
+                  x = min(right, max(0, x))
+                  y = min(bottom, max(0, y))
+                  return f'translate({x}px,{y}px)'
+
+              svg, count = move.subn(constrain, svg)
+              assert count and count == svg.count('translate(')
+              # Complete partial weeks with empty squares so the edge has a track.
+              padding = ''.join(f'<rect class="c" x="{x}" y="{y}" rx="2" ry="2"/>'
+                                for x in xs for y in ys if (x, y) not in cells)
+              svg = svg.replace('</style>', '</style>' + padding, 1)
+              ET.fromstring(svg)
+              assert all(0 <= int(x) <= right and 0 <= int(y) <= bottom
+                         for x, y in move.findall(svg))
+              print(f'{path}: checked {count} positions on {len(xs)} x {len(ys)} grid')
+              path.write_text(svg)
+          PY
       - name: Check both animations
         run: |
           for file in dist/github-snake{,-dark}.svg; do
