@@ -81,7 +81,7 @@ A community publishing platform. Writers can sign in with Google and use a block
 <table>
 <tr><td width="110" align="right"><b>Languages</b></td><td width="480"><img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&theme=dark" alt="JavaScript, TypeScript, Python, C++, HTML, CSS" /></td></tr>
 <tr><td width="110" align="right"><b>Frontend</b></td><td width="480"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui&theme=dark" alt="React, Next.js, Redux, Tailwind CSS, Material UI" /></td></tr>
-<tr><td width="110" align="right"><b>Backend &amp; APIs</b></td><td width="480"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" alt="Node.js, Express, FastAPI, Prisma" /></td></tr>
+<tr><td width="110" align="right"><b>Backend &amp; APIs</b></td><td width="480"><img src="https://skillicons.dev/icons?i=nodejs,fastapi,prisma&theme=dark" alt="Node.js, FastAPI, Prisma" /></td></tr>
 <tr><td width="110" align="right"><b>Databases</b></td><td width="480"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Supabase" /></td></tr>
 <tr><td width="110" align="right"><b>AI / ML</b></td><td width="480"><img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pandas&theme=dark" alt="TensorFlow, OpenCV, scikit-learn, pandas" /></td></tr>
 <tr><td width="110" align="right"><b>Tools &amp; DevOps</b></td><td width="480"><img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,autocad,matlab&theme=dark" alt="Git, GitHub, Docker, Postman, VS Code, AutoCAD, MATLAB" /></td></tr>
@@ -111,7 +111,8 @@ A community publishing platform. Writers can sign in with Google and use a block
 
 ![GitHub profile activity summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=piyushkumariiitj&theme=tokyonight)
 
-![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyushkumariiitj&theme=tokyonight)
-
-![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=piyushkumariiitj&theme=tokyonight)
+<p align="center">
+  <img width="49%" alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=piyushkumariiitj&theme=tokyonight" />
+  <img width="49%" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=piyushkumariiitj&theme=tokyonight" />
+</p>
 
