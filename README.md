@@ -20,7 +20,7 @@ I build web applications and work on authentication, backend APIs, and applied m
 
 ### Software Development Intern — Tata Steel
 
-**Jamshedpur, India (Hybrid)** · <code>Jun 2026 – Present</code>
+**Jamshedpur, India (Hybrid)** · <code>Jun 2026 – Aug 2026</code>
 
 - 🔐 Worked on a login flow with user ID, password, and CAPTCHA verification.
 - 🧩 Implemented input validation and error handling on the frontend and backend.
