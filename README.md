@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man animation eating my GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake-dark.svg">
+  <img alt="Snake eating my green GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake.svg">
 </picture>
 
 # Piyush Kumar
@@ -11,16 +11,37 @@ I build web applications and work on authentication, backend APIs, and applied m
 
 [LinkedIn](https://www.linkedin.com/in/piyushkumariiitj/) · [Email](mailto:piyush990841@gmail.com) · [GitHub repositories](https://github.com/piyushkumariiitj?tab=repositories)
 
-## Internship Experience
+## 💼 Experience
 
-### <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Tata_Steel_Logo.svg" alt="" width="76" /> &nbsp;Tata Steel · Software Development Intern
+<table>
+<tr>
+<td width="100" align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Tata_Steel_Logo.svg" alt="" width="76" /></td>
+<td width="700">
 
-- Worked on a login system with user ID, password, and CAPTCHA verification.
-- Worked on frontend and backend input validation, error handling, and automated email notifications for authentication events.
+### Software Development Intern — Tata Steel
 
-### <img src="https://www.iiitdmj.ac.in/img/logo_mobile.png" alt="IIITDM Jabalpur logo" width="30" height="30" /> &nbsp;IIITDM Jabalpur · Web Development Internship
+**Jamshedpur, India (Hybrid)** · <code>Jun 2026 – Present</code>
 
-- Worked on the [Inter IIIT Employees Sports Meet 2026 website](https://employee-sportsmeet.iiitdmj.ac.in/) as part of my internship. The site brings together schedules, fixtures, results, and medal standings for a Sports Meet that brought 11 institutes to IIITDM Jabalpur to compete across 13 sports.
+- 🔐 Worked on a login flow with user ID, password, and CAPTCHA verification.
+- 🧩 Implemented input validation and error handling on the frontend and backend.
+- 📧 Integrated automated email notifications for authentication events.
+
+</td>
+</tr>
+<tr>
+<td width="100" align="center"><img src="https://www.iiitdmj.ac.in/img/logo_mobile.png" alt="IIITDM Jabalpur logo" width="30" height="30" /></td>
+<td width="700">
+
+### Web Development Intern — IIITDM Jabalpur
+
+**Jabalpur, India** · [Inter IIIT Employees Sports Meet 2026](https://employee-sportsmeet.iiitdmj.ac.in/)
+
+- 🏆 Helped build the event website for **11 institutes** competing across **13 sports**.
+- 📊 Visitors can check [fixtures and schedules](https://employee-sportsmeet.iiitdmj.ac.in/schedule), [match results](https://employee-sportsmeet.iiitdmj.ac.in/results), and [standings](https://employee-sportsmeet.iiitdmj.ac.in/points).
+
+</td>
+</tr>
+</table>
 
 ## Featured Projects
 
@@ -34,23 +55,14 @@ A community publishing platform built with **Next.js, Supabase, and Tailwind CSS
 
 ## Technical Skills
 
-**Languages**  
-![JavaScript, TypeScript, Python, C++, HTML, CSS](https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&theme=dark)
-
-**Frontend**  
-![React, Next.js, Redux, Tailwind CSS, Material UI](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui&theme=dark)
-
-**Backend & APIs**  
-![Node.js, Express, FastAPI, Prisma](https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark)
-
-**Databases**  
-![PostgreSQL, MongoDB, MySQL, Supabase](https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase&theme=dark)
-
-**Machine learning**  
-![TensorFlow, OpenCV, scikit-learn, pandas](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pandas&theme=dark)
-
-**Tools**  
-![Git, GitHub, Docker, Postman, VS Code, AutoCAD, MATLAB](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,autocad,matlab&theme=dark)
+<table>
+<tr><td width="110" align="right"><b>Languages</b></td><td width="480"><img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&theme=dark" alt="JavaScript, TypeScript, Python, C++, HTML, CSS" /></td></tr>
+<tr><td width="110" align="right"><b>Frontend</b></td><td width="480"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui&theme=dark" alt="React, Next.js, Redux, Tailwind CSS, Material UI" /></td></tr>
+<tr><td width="110" align="right"><b>Backend &amp; APIs</b></td><td width="480"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" alt="Node.js, Express, FastAPI, Prisma" /></td></tr>
+<tr><td width="110" align="right"><b>Databases</b></td><td width="480"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Supabase" /></td></tr>
+<tr><td width="110" align="right"><b>AI / ML</b></td><td width="480"><img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pandas&theme=dark" alt="TensorFlow, OpenCV, scikit-learn, pandas" /></td></tr>
+<tr><td width="110" align="right"><b>Tools &amp; DevOps</b></td><td width="480"><img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,autocad,matlab&theme=dark" alt="Git, GitHub, Docker, Postman, VS Code, AutoCAD, MATLAB" /></td></tr>
+</table>
 
 ![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square)
