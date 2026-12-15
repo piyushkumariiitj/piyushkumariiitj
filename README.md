@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake-dark.svg">
-  <img alt="Snake eating my green GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake-dark.svg?grid=bounded">
+  <img alt="Snake eating my green GitHub contribution squares" src="https://raw.githubusercontent.com/piyushkumariiitj/piyushkumariiitj/refs/heads/output/github-snake.svg?grid=bounded">
 </picture>
 
 <h1 align="center">Hi, I’m Piyush Kumar 👋</h1>
@@ -103,10 +103,8 @@ A community publishing platform. Writers can sign in with Google and use a block
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square)
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk)
 ![Better Auth](https://img.shields.io/badge/Better_Auth-2c5364?style=flat-square)
 ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark)
 ![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-D71920?style=flat-square)
 
