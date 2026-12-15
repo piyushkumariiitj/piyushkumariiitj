@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/piyushkumariiitj/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
-  <a href="mailto:piyush990841@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-116A73?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="mailto:piiyush.kumariiitj@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-116A73?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
   <a href="https://github.com/piyushkumariiitj?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
