@@ -45,13 +45,36 @@ I build web applications and work on authentication, backend APIs, and applied m
 
 ## Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### [Lumina CLI](https://github.com/piyushkumariiitj/lumina-cli)
 
-A terminal-based AI coding assistant that can explain code, help debug a project, and work through changes in an existing repository. Its `lumina task` mode proposes a plan for your approval, then edits files and reports the results of checks such as tests, linting, or a build.
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-32733B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" />
+<img alt="Express" src="https://img.shields.io/badge/Express-333333?style=flat-square&amp;logo=express&amp;logoColor=white" />
+<img alt="Groq" src="https://img.shields.io/badge/Groq-C2410C?style=flat-square" />
+<img alt="Prisma" src="https://img.shields.io/badge/Prisma-35495E?style=flat-square&amp;logo=prisma&amp;logoColor=white" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
+
+An AI coding assistant for the terminal. Ask it to explain code, debug a project, or plan a change with `lumina task`. Once you approve the plan, it edits files and reports the results of tests, lint checks, and builds.
+
+</td>
+<td width="50%" valign="top">
 
 ### [OpenBlog](https://github.com/piyushkumariiitj/OpenBlog)
 
-A community publishing platform built with **Next.js, Supabase, and Tailwind CSS**. Writers can sign in with Google and use a block editor to compose stories with images and code snippets. Readers can browse recent posts on the homepage or explore the full archive.
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-171717?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" />
+<img alt="React" src="https://img.shields.io/badge/React-155E75?style=flat-square&amp;logo=react&amp;logoColor=white" />
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-116149?style=flat-square&amp;logo=supabase&amp;logoColor=white" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-036883?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" />
+<img alt="Editor.js" src="https://img.shields.io/badge/Editor.js-4F46A5?style=flat-square" />
+
+A community publishing platform. Writers can sign in with Google and use a block editor to publish stories with images and code snippets. Readers can browse recent posts on the homepage or explore the full archive.
+
+</td>
+</tr>
+</table>
 
 ## Technical Skills
 
