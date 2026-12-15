@@ -63,11 +63,22 @@ jobs:
               assert all(0 <= int(x) <= right and 0 <= int(y) <= bottom
                          for x, y in move.findall(svg))
               print(f'{path}: checked {count} positions on {len(xs)} x {len(ys)} grid')
+              # Keep the head and tail within the painted edges of the squares.
+              tree = ET.fromstring(svg)
+              for segment in tree.findall('{*}rect'):
+                  if segment.get('class', '').startswith('s '):
+                      for axis, size in [('x', 'width'), ('y', 'height')]:
+                          length = min(float(segment.get(size)), 12)
+                          segment.set(size, str(length))
+                          segment.set(axis, str((step - length) / 2))
+              ET.register_namespace('', 'http://www.w3.org/2000/svg')
+              svg = ET.tostring(tree, encoding='unicode')
               (Path('bounded') / path.name).write_text(svg)
+              (Path('bounded') / path.name.replace('github-snake', 'calendar-snake')).write_text(svg)
           PY
       - name: Check both animations
         run: |
-          for file in bounded/github-snake{,-dark}.svg; do
+          for file in bounded/calendar-snake{,-dark}.svg; do
             grep -q '@keyframes' "$file"
           done
       - name: Publish light and dark SVGs
@@ -82,4 +93,4 @@ jobs:
         run: |
           base="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/output"
           echo "### 🐍 Contribution snake" >> "$GITHUB_STEP_SUMMARY"
-          echo "[Light]($base/github-snake.svg) · [Dark]($base/github-snake-dark.svg) · [Profile]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY_OWNER)" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Light]($base/calendar-snake.svg) · [Dark]($base/calendar-snake-dark.svg) · [Profile]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY_OWNER)" >> "$GITHUB_STEP_SUMMARY"
